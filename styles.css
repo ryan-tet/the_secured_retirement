@@ -272,7 +272,11 @@ select {
 .feature-icon svg {
   width: 1.7rem;
   height: 1.7rem;
-  fill: var(--navy);
+  fill: none;
+  stroke: var(--navy);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
 }
 
 .feature-card h3 {

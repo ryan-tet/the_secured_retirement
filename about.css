@@ -1,11 +1,11 @@
 .about-page {
-  --about-blue: #2863ed;
-  --about-blue-soft: #e4edff;
-  --about-ink: #123d66;
-  --about-text: #294b72;
-  --about-muted: #607995;
-  --about-panel: #f3f6fc;
-  background: #fff;
+  --about-blue: #946b2e;
+  --about-blue-soft: rgba(233, 200, 135, 0.14);
+  --about-ink: #112d4d;
+  --about-text: #1a2a39;
+  --about-muted: #455c6d;
+  --about-panel: #f6f3f0;
+  background: var(--about-panel);
   color: var(--about-text);
 }
 
@@ -21,7 +21,8 @@
   max-width: 1320px;
   margin: 0 auto;
   padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 6vw, 5.5rem);
-  background: #edf3fd;
+  background: var(--navy);
+  color: #fff;
 }
 
 .about-eyebrow {
@@ -38,6 +39,7 @@
   padding: 0.55rem 0.85rem;
   border-radius: 999px;
   background: var(--about-blue-soft);
+  color: var(--gold-soft);
   letter-spacing: 0.08em;
 }
 
@@ -51,6 +53,7 @@
 .about-hero h1 {
   max-width: 680px;
   margin: 0.65rem 0 1rem;
+  color: #fff;
   font-size: clamp(2.6rem, 4vw, 4.2rem);
   line-height: 0.98;
 }
@@ -70,16 +73,16 @@
   min-height: 3.35rem;
   padding: 0.9rem 1.45rem;
   border-radius: 0.8rem;
-  background: var(--about-blue);
-  box-shadow: 0 12px 22px rgba(40, 99, 237, 0.22);
-  color: #fff;
+  background: linear-gradient(180deg, #d7b26d 0%, #c29345 100%);
+  box-shadow: 0 12px 22px rgba(9, 17, 30, 0.18);
+  color: var(--navy);
   font-weight: 800;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .about-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 15px 25px rgba(40, 99, 237, 0.28);
+  box-shadow: 0 15px 25px rgba(9, 17, 30, 0.24);
 }
 
 .about-hero-photo {
@@ -99,7 +102,7 @@
 
 .about-hero-photo figcaption {
   margin-top: 0.75rem;
-  color: var(--about-muted);
+  color: rgba(255, 255, 255, 0.78);
   font-size: 0.82rem;
 }
 
@@ -257,8 +260,8 @@
 
 .about-contact {
   padding: clamp(3.5rem, 7vw, 5rem) 2rem;
-  background: #102653;
-  color: #d7e4ff;
+  background: var(--navy-deep);
+  color: rgba(255, 255, 255, 0.82);
   text-align: center;
 }
 
@@ -282,7 +285,7 @@
 .about-contact-details {
   max-width: 600px;
   margin: 0 auto;
-  color: #a9c5f3;
+  color: var(--gold-soft);
   font-size: 0.92rem;
   line-height: 1.7;
 }
