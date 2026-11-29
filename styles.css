@@ -348,7 +348,7 @@ select {
 }
 
 .check-list li::before {
-  content: "\2713";
+  content: "!";
   position: absolute;
   left: 0;
   top: 0;
@@ -361,6 +361,7 @@ select {
   color: var(--navy);
   font-weight: 900;
   font-size: 1rem;
+  line-height: 1;
 }
 
 .emphasis {
